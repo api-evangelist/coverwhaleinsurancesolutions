@@ -66,7 +66,7 @@
 
 Cover Whale is a commercial auto insurtech that quotes, binds, and issues policies through an always-on underwriting engine called DriveSmart. The platform pre-fills DOT and fleet data, pulls real-time driver and vehicle records, analyzes telematics for safety trends, and reviews loss runs so brokers can produce a bindable quote in an average of eighteen minutes rather than two to five days. It pairs instant policy issuance with continuous underwriting, digital driver coaching for more than sixteen thousand drivers, and A-rated carrier partnerships. The company (legally Cover Whale Insurance Solutions, founded 2019) publishes a public REST API at docs.coverwhale.com covering authentication, quoting, submissions, policy lifecycle, endorsements, and webhook subscriptions.
 
-**Areas:** Insurance · Commercial Auto Insurance · Insurtech · Underwriting · Telematics · Risk Management · Fleet Safety · Policy Lifecycle · Webhooks · Company
+**Areas:** Insurance · Commercial Auto Insurance · Insurtech · Underwriting · Telematics · Risk Management · Fleet Safety · Policy Lifecycle · Webhook · Company
 
 ## Cover Whale on APIs.io
 
@@ -93,11 +93,17 @@ Event-driven and webhook contracts.
 
 - [Coverwhaleinsurancesolutions Webhooks](https://apis.io/asyncapis/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [cover-whale](https://apis.io/servers/coverwhaleinsurancesolutions/cover-whale/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Coverwhaleinsurancesolutions Agentic Access](https://apis.io/agentic-access/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-agentic-access/)
+- [Cover Whale Agentic Access](https://apis.io/agentic-access/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -111,11 +117,12 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Coverwhaleinsurancesolutions Context](https://apis.io/jsonld/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-context/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Coverwhaleinsurancesolutions Openapi Overlay](https://apis.io/overlays/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-openapi-overlay/)
+- [Cover Whale Openapi Overlay](https://apis.io/overlays/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-openapi-overlay/)
+- [Cover Whale Quoting Api Certification Overlay](https://apis.io/overlays/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-quoting-api-certification-overlay/)
 
 #### Governance rules (1)
 
@@ -127,21 +134,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coverwhaleinsurancesolutions Authentication](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-authentication/)
-- [Coverwhaleinsurancesolutions Domain Security](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-domain-security/)
-- [Coverwhaleinsurancesolutions Vulnerability Disclosure](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-vulnerability-disclosure/)
+- [Cover Whale Authentication](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-authentication/)
+- [Cover Whale Domain Security](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-domain-security/)
+- [Cover Whale Vulnerability Disclosure](https://apis.io/security/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Coverwhaleinsurancesolutions Plans Pricing](https://apis.io/plans/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-plans-pricing/)
+- [Cover Whale Plans Pricing](https://apis.io/plans/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Coverwhaleinsurancesolutions Rate Limits](https://apis.io/rate-limits/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-rate-limits/)
+- [Cover Whale Rate Limits](https://apis.io/rate-limits/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Cover Whale Finops](https://apis.io/finops/coverwhaleinsurancesolutions/coverwhaleinsurancesolutions-finops/)
 
 ## Where to find this API
 
@@ -158,32 +171,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.2** — minimal · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 35.7 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Discoverability | 85.7 |
+| Contract quality | 70.6 |
+| Contract governance | 35.6 |
+| Operational transparency | 57.1 |
+| Developer ergonomics | 56.5 |
+| Access clarity | 42.6 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 37.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
-| Reversibility Documented | — |
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | — |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
-| Rate Limit Signal | — |
-| Event Surface Described | — |
-| Agent Skills | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -192,10 +205,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 27.2** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coverwhaleinsurancesolutions/](https://apis.io/providers/coverwhaleinsurancesolutions/).
 
